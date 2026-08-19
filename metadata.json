@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản lý Sự kiện Đoàn - Hội ĐHHP",
+  "description": "Hệ thống Quản lý và Điểm danh Sự kiện Đoàn Thanh niên - Hội Sinh viên Trường Đại học Hải Phòng (ĐHHP) với QR Ticket, Check-in trực tiếp, Quản lý Quota, Phân quyền và Báo cáo Thống kê.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
